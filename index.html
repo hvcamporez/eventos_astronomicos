@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Chuvas de Meteoros</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>☄️ Chuvas de Meteoros</h1>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Visíveis Hoje</h3>
+        <span id="qtdHoje">0</span>
+      </div>
+      <div class="card">
+        <h3>Próximos 2 Meses</h3>
+        <span id="qtdProximos">0</span>
+      </div>
+    </div>
+
+    <h2>Chuvas Visíveis Hoje</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Nome</th>
+          <th>Intensidade</th>
+          <th>Hemisfério</th>
+          <th>Período</th>
+        </tr>
+      </thead>
+      <tbody id="tabelaHoje"></tbody>
+    </table>
+
+    <h2>Próximas Chuvas (2 meses)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Nome</th>
+          <th>Intensidade</th>
+          <th>Hemisfério</th>
+          <th>Período</th>
+        </tr>
+      </thead>
+      <tbody id="tabelaProximos"></tbody>
+    </table>
+  </div>
+
+  <script src="script/data.js"></script>
+  <script src="script/funcoesLogicas.js"></script>
+  <script src="script/funcoesInterface.js"></script>
+  <script src="script/principal.js"></script>
+</body>
+</html>
